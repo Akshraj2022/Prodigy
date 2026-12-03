@@ -1,0 +1,284 @@
+.d-founder-card,
+.d-startup-card,
+.d-project-card,
+.d-partner-card,
+.d-credit-card,
+.d-opp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.d-founder-card--compact {
+  width: 282px;
+  flex-shrink: 0;
+}
+
+.d-startup-card--compact {
+  width: 292px;
+  flex-shrink: 0;
+}
+
+.d-founder-card__top,
+.d-startup-card__head,
+.d-partner-card__head,
+.d-credit-card__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.d-founder-card__meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.d-founder-card__name-row,
+.d-startup-card__title-row,
+.d-partner-card__title-row,
+.d-credit-card__top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.d-founder-card--compact .d-founder-card__name-row .t-card {
+  font-size: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.d-match-chip {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-soft-ink);
+  background: var(--accent-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.d-founder-card__headline,
+.d-startup-card__tagline,
+.d-project-card__desc,
+.d-partner-card__benefit,
+.d-credit-card__summary,
+.d-opp-card__summary {
+  font-size: 14.5px;
+  line-height: 1.46;
+  color: var(--ink-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.d-tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.d-more-count {
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  padding-inline: 4px;
+}
+
+.d-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.d-card-footer__btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.d-inline-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.d-mini-btn {
+  min-height: 36px;
+  padding: 0 11px;
+  border-radius: var(--r-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  background: var(--bg-subtle);
+}
+
+.d-mini-btn.is-active {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* Startup Card specifics */
+.d-startup-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.d-startup-card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.d-avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.d-avatar-stack__img {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid var(--bg-card);
+  margin-left: -6px;
+}
+
+.d-avatar-stack__img:first-child {
+  margin-left: 0;
+}
+
+.d-role-need {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent-soft-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Project Card & Opportunity Card */
+.d-project-card__top,
+.d-opp-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.d-project-card__badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.d-bookmark-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-secondary);
+  background: var(--bg-subtle);
+}
+
+.d-bookmark-btn.is-saved {
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+}
+
+.d-bookmark-btn.is-saved svg {
+  animation: popBounce 280ms var(--ease-enter) both;
+}
+
+.d-project-card__meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg-subtle);
+  border-radius: var(--r-sm);
+}
+
+.d-meta-label {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.d-meta-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-primary);
+  margin-top: 2px;
+}
+
+/* Brand tiles for real SVG partner marks — light neutral tile keeps full-color & dark marks legible */
+.d-brand-tile {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #F0F0F4;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.d-brand-tile__img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.d-brand-tile__mono {
+  font-size: 13px;
+  font-weight: 600;
+  color: #151515;
+}
+
+.d-credit-amount {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.d-code-pill {
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+}

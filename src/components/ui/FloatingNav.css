@@ -1,0 +1,140 @@
+.floating-nav-wrap {
+  position: absolute;
+  left: var(--s-5);
+  right: var(--s-5);
+  bottom: calc(var(--s-5) + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  pointer-events: none;
+}
+
+.floating-nav {
+  pointer-events: auto;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 28px;
+  background: var(--nav-glass);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid var(--nav-border);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 12px 32px rgba(0, 0, 0, 0.24);
+}
+
+.floating-nav__item,
+.floating-nav__create {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 48px;
+  color: var(--text-secondary);
+  position: relative;
+}
+
+.floating-nav__item.is-active {
+  color: var(--text-primary);
+}
+
+.floating-nav__icon-box {
+  position: relative;
+  width: 44px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+}
+
+.floating-nav__icon-box svg {
+  position: relative;
+  z-index: 1;
+  transition: transform 200ms var(--ease), color 180ms var(--ease);
+}
+
+.floating-nav__item.is-active .floating-nav__icon-box svg {
+  transform: translateY(-0.5px);
+  color: var(--accent-primary);
+  animation: popBounce 260ms var(--ease-enter) both;
+}
+
+.floating-nav__active-bg {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  animation: navPillIn 220ms var(--ease) both;
+}
+
+@keyframes navPillIn {
+  from {
+    opacity: 0;
+    transform: scale(0.84);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.floating-nav__label {
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.floating-nav__item.is-active .floating-nav__label {
+  color: var(--text-primary);
+}
+
+.floating-nav__badge {
+  position: absolute;
+  top: 4px;
+  right: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent-primary);
+  z-index: 2;
+}
+
+/* Central Create action — compact elevated action with warm #FF5500 identity */
+.floating-nav__create-pill {
+  width: 42px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  color: var(--accent-primary);
+  border: 1px solid rgba(255, 85, 0, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 180ms var(--ease),
+    color 180ms var(--ease),
+    border-color 180ms var(--ease),
+    transform 150ms var(--ease);
+}
+
+.floating-nav__create.is-active .floating-nav__create-pill {
+  background: var(--accent-primary);
+  color: #0E0E10;
+  border-color: var(--accent-primary);
+}
+
+.floating-nav__create.is-active .floating-nav__label {
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-nav__active-bg,
+  .floating-nav__icon-box svg,
+  .floating-nav__create-pill {
+    animation: none !important;
+    transition: none !important;
+  }
+}

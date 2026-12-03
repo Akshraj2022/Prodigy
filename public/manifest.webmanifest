@@ -1,0 +1,24 @@
+{
+  "name": "PRODIGY",
+  "short_name": "PRODIGY",
+  "description": "Where young founders are made.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E0E10",
+  "theme_color": "#0E0E10",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/brand/prodigy-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/brand/prodigy-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
